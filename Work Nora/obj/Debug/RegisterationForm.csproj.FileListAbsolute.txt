@@ -1,0 +1,11 @@
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.Properties.Resources.resources
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.csproj.GenerateResource.cache
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.csproj.CoreCompileInputs.cache
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\bin\Debug\RegisterationForm.exe.config
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\bin\Debug\RegisterationForm.exe
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\bin\Debug\RegisterationForm.pdb
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.exe
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.pdb
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.csproj.AssemblyReference.cache
+C:\Users\DBi\source\repos\secondLecture\RegisterationForm\RegisterationForm\obj\Debug\RegisterationForm.frmRegistration.resources
